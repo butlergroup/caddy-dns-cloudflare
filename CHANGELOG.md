@@ -1,3 +1,16 @@
+## caddy-dns-cloudflare Version v0.2.101 (12-03-2026)
+
+#### New Features
+
+#### Improvements
+
+- Updated github.com/miekg/dns from v1.1.73 to v1.1.74 through automated dependency management
+- chore: Update go.mod dependencies
+
+#### Fixes
+
+---
+
 ## caddy-dns-cloudflare Version v0.2.100 (11-26-2026)
 
 #### New Features
