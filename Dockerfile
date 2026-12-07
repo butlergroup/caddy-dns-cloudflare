@@ -9,7 +9,7 @@ RUN go install github.com/caddyserver/xcaddy/cmd/xcaddy@latest && \
     --output /usr/bin/caddy \
     --with "github.com/butlergroup/caddy-dns-cloudflare=."
 
-FROM alpine:latest@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:latest@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 # added zlib to address CVE-2026-22184
 # added openssl to address CVE-2026-2673
