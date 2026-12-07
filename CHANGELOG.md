@@ -1,3 +1,16 @@
+## caddy-dns-cloudflare Version v0.2.103 (12-07-2026)
+
+#### New Features
+
+#### Improvements
+
+- Updated alpine from `f59abe6` to `6944791` through automated dependency management
+- updated-dependencies:
+
+#### Fixes
+
+---
+
 ## caddy-dns-cloudflare Version v0.2.102 (12-05-2026)
 
 #### New Features
