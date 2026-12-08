@@ -1,3 +1,16 @@
+## caddy-dns-cloudflare Version v0.2.104 (12-08-2026)
+
+#### New Features
+
+#### Improvements
+
+- Updated github.com/zeebo/blake3 from v0.2.4 to v0.3.0 through automated dependency management
+- chore: Update go.mod dependencies
+
+#### Fixes
+
+---
+
 ## caddy-dns-cloudflare Version v0.2.103 (12-07-2026)
 
 #### New Features
