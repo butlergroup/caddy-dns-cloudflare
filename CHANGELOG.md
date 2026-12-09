@@ -1,3 +1,17 @@
+## caddy-dns-cloudflare Version v0.2.106 (12-09-2026)
+
+#### New Features
+
+#### Improvements
+
+- Updated golang.org/x/net from v0.63.0 to v0.64.0 through automated dependency management
+- Updated golang.org/x/sys from v0.50.0 to v0.51.0 through automated dependency management
+- chore: Update go.mod dependencies
+
+#### Fixes
+
+---
+
 ## caddy-dns-cloudflare Version v0.2.105 (12-08-2026)
 
 #### New Features
