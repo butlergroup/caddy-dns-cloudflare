@@ -1,3 +1,16 @@
+## caddy-dns-cloudflare Version v0.2.109 (12-17-2026)
+
+#### New Features
+
+#### Improvements
+
+- Updated caddy from `86e132d` to `9b3b78b` through automated dependency management
+- updated-dependencies:
+
+#### Fixes
+
+---
+
 ## caddy-dns-cloudflare Version v0.2.108 (12-15-2026)
 
 #### New Features
