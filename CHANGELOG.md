@@ -1,3 +1,16 @@
+## caddy-dns-cloudflare Version v0.2.110 (12-23-2026)
+
+#### New Features
+
+#### Improvements
+
+- Updated github.com/mholt/acmez/v3 from v3.1.7 to v3.2.0 through automated dependency management
+- chore: Update go.mod dependencies
+
+#### Fixes
+
+---
+
 ## caddy-dns-cloudflare Version v0.2.109 (12-17-2026)
 
 #### New Features
