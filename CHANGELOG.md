@@ -1,3 +1,17 @@
+## caddy-dns-cloudflare Version v0.2.111 (12-24-2026)
+
+#### New Features
+
+#### Improvements
+
+- Updated github.com/pandatix/go-abnf from v0.5.5 to v0.6.0 through automated dependency management
+- Updated github.com/prometheus/common from v0.74.0 to v0.75.0 through automated dependency management
+- chore: Update go.mod dependencies
+
+#### Fixes
+
+---
+
 ## caddy-dns-cloudflare Version v0.2.110 (12-23-2026)
 
 #### New Features
